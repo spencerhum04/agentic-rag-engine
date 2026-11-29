@@ -2,6 +2,8 @@
 
 A self-correcting Retrieval Augmented Generation (RAG) system engineered to minimize AI hallucinations.
 
+i still got a lot of stuff on my local im working on and havent committed yet
+
 ## Key Features
 - Self-Correcting Mechanism: Implements a "Grader" node that evaluates the faithfulness of the LLM's response against source documents before returning it to the user.
 - Stateful Orchestration: Uses LangGraph to maintain state across the retrieval, generation, and grading steps, enabling complex cyclic logic.
