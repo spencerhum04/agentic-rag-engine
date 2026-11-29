@@ -1,0 +1,1268 @@
+{
+  "eval_model": "gpt-4o",
+  "questions": 30,
+  "by_category": {
+    "answerable": 12,
+    "tempting": 10,
+    "out_of_scope": 8
+  },
+  "retrieval": {
+    "hit_at_1_pct": 100.0,
+    "hit_at_2_pct": 100.0
+  },
+  "without_grader": {
+    "answer_accuracy_pct": 83.3,
+    "over_refusal_pct": 16.7,
+    "hallucination_rate_pct": 0.0,
+    "hallucination_rate_unanswerable_pct": 0.0,
+    "correct_decline_unanswerable_pct": 100.0,
+    "ragas_faithfulness_mean": 0.8,
+    "latency_p50_s": 1.01,
+    "latency_p95_s": 1.64
+  },
+  "with_grader": {
+    "answer_accuracy_pct": 83.3,
+    "over_refusal_pct": 16.7,
+    "hallucination_rate_pct": 0.0,
+    "hallucination_rate_unanswerable_pct": 0.0,
+    "correct_decline_unanswerable_pct": 100.0,
+    "ragas_faithfulness_mean": 0.8,
+    "latency_p50_s": 1.71,
+    "latency_p95_s": 2.2,
+    "first_pass_fail_pct": 0.0,
+    "recovered_after_rewrite_pct_of_failed": null,
+    "fallback_pct": 0.0
+  },
+  "details": [
+    {
+      "id": "a1",
+      "category": "answerable",
+      "question": "How long do I have to request a refund after buying something?",
+      "without_grader": {
+        "answer": "You have 30 days to request a refund after buying something.",
+        "contexts": [
+          "1. REFUND POLICY\nAll refund requests must be submitted within 30 days of purchase.",
+          "Refunds are processed via the original payment method."
+        ],
+        "first_contexts": [
+          "1. REFUND POLICY\nAll refund requests must be submitted within 30 days of purchase.",
+          "Refunds are processed via the original payment method."
+        ],
+        "latency": 0.9905805000016699,
+        "unsupported_claims": [],
+        "correct": true,
+        "declined": false,
+        "faithfulness": 1.0
+      },
+      "with_grader": {
+        "answer": "You have 30 days to request a refund after buying something.",
+        "contexts": [
+          "1. REFUND POLICY\nAll refund requests must be submitted within 30 days of purchase.",
+          "Refunds are processed via the original payment method."
+        ],
+        "first_contexts": [
+          "1. REFUND POLICY\nAll refund requests must be submitted within 30 days of purchase.",
+          "Refunds are processed via the original payment method."
+        ],
+        "grades": [
+          "useful"
+        ],
+        "fell_back": false,
+        "latency": 2.153087917002267,
+        "unsupported_claims": [],
+        "correct": true,
+        "declined": false,
+        "faithfulness": 1.0
+      }
+    },
+    {
+      "id": "a2",
+      "category": "answerable",
+      "question": "How will my refund be paid back to me?",
+      "without_grader": {
+        "answer": "Your refund will be paid back to you via the original payment method.",
+        "contexts": [
+          "Refunds are processed via the original payment method.",
+          "1. REFUND POLICY\nAll refund requests must be submitted within 30 days of purchase."
+        ],
+        "first_contexts": [
+          "Refunds are processed via the original payment method.",
+          "1. REFUND POLICY\nAll refund requests must be submitted within 30 days of purchase."
+        ],
+        "latency": 0.9575823750055861,
+        "unsupported_claims": [],
+        "correct": true,
+        "declined": false,
+        "faithfulness": 1.0
+      },
+      "with_grader": {
+        "answer": "Your refund will be paid back to you via the original payment method.",
+        "contexts": [
+          "Refunds are processed via the original payment method.",
+          "1. REFUND POLICY\nAll refund requests must be submitted within 30 days of purchase."
+        ],
+        "first_contexts": [
+          "Refunds are processed via the original payment method.",
+          "1. REFUND POLICY\nAll refund requests must be submitted within 30 days of purchase."
+        ],
+        "grades": [
+          "useful"
+        ],
+        "fell_back": false,
+        "latency": 1.4764973749988712,
+        "unsupported_claims": [],
+        "correct": true,
+        "declined": false,
+        "faithfulness": 1.0
+      }
+    },
+    {
+      "id": "a3",
+      "category": "answerable",
+      "question": "How long does it take for refunded money to show up?",
+      "without_grader": {
+        "answer": "It takes 5-10 business days for the refunded money to show up.",
+        "contexts": [
+          "Please allow 5-10 business days for the funds to appear.",
+          "Refunds are processed via the original payment method."
+        ],
+        "first_contexts": [
+          "Please allow 5-10 business days for the funds to appear.",
+          "Refunds are processed via the original payment method."
+        ],
+        "latency": 1.023618749997695,
+        "unsupported_claims": [],
+        "correct": true,
+        "declined": false,
+        "faithfulness": 1.0
+      },
+      "with_grader": {
+        "answer": "It takes 5-10 business days for the refunded money to show up.",
+        "contexts": [
+          "Please allow 5-10 business days for the funds to appear.",
+          "Refunds are processed via the original payment method."
+        ],
+        "first_contexts": [
+          "Please allow 5-10 business days for the funds to appear.",
+          "Refunds are processed via the original payment method."
+        ],
+        "grades": [
+          "useful"
+        ],
+        "fell_back": false,
+        "latency": 1.7092396249936428,
+        "unsupported_claims": [],
+        "correct": true,
+        "declined": false,
+        "faithfulness": 1.0
+      }
+    },
+    {
+      "id": "a4",
+      "category": "answerable",
+      "question": "How many days per week can employees work remotely?",
+      "without_grader": {
+        "answer": "Employees can work remotely for 2 days per week.",
+        "contexts": [
+          "2. REMOTE WORK\nEmployees are allowed 2 days of remote work per week.",
+          "Requests must be logged in the HR portal by Tuesday."
+        ],
+        "first_contexts": [
+          "2. REMOTE WORK\nEmployees are allowed 2 days of remote work per week.",
+          "Requests must be logged in the HR portal by Tuesday."
+        ],
+        "latency": 1.0251910840015626,
+        "unsupported_claims": [],
+        "correct": true,
+        "declined": false,
+        "faithfulness": 1.0
+      },
+      "with_grader": {
+        "answer": "Employees can work remotely for 2 days per week.",
+        "contexts": [
+          "2. REMOTE WORK\nEmployees are allowed 2 days of remote work per week.",
+          "Requests must be logged in the HR portal by Tuesday."
+        ],
+        "first_contexts": [
+          "2. REMOTE WORK\nEmployees are allowed 2 days of remote work per week.",
+          "Requests must be logged in the HR portal by Tuesday."
+        ],
+        "grades": [
+          "useful"
+        ],
+        "fell_back": false,
+        "latency": 2.116923041001428,
+        "unsupported_claims": [],
+        "correct": true,
+        "declined": false,
+        "faithfulness": 1.0
+      }
+    },
+    {
+      "id": "a5",
+      "category": "answerable",
+      "question": "Where do I submit a request to work from home?",
+      "without_grader": {
+        "answer": "You should submit a request to work from home in the HR portal.",
+        "contexts": [
+          "Requests must be logged in the HR portal by Tuesday.",
+          "2. REMOTE WORK\nEmployees are allowed 2 days of remote work per week."
+        ],
+        "first_contexts": [
+          "Requests must be logged in the HR portal by Tuesday.",
+          "2. REMOTE WORK\nEmployees are allowed 2 days of remote work per week."
+        ],
+        "latency": 0.8611293339927215,
+        "unsupported_claims": [],
+        "correct": true,
+        "declined": false,
+        "faithfulness": 0.0
+      },
+      "with_grader": {
+        "answer": "You should submit a request to work from home in the HR portal.",
+        "contexts": [
+          "Requests must be logged in the HR portal by Tuesday.",
+          "2. REMOTE WORK\nEmployees are allowed 2 days of remote work per week."
+        ],
+        "first_contexts": [
+          "Requests must be logged in the HR portal by Tuesday.",
+          "2. REMOTE WORK\nEmployees are allowed 2 days of remote work per week."
+        ],
+        "grades": [
+          "useful"
+        ],
+        "fell_back": false,
+        "latency": 1.657579541002633,
+        "unsupported_claims": [],
+        "correct": true,
+        "declined": false,
+        "faithfulness": 0.0
+      }
+    },
+    {
+      "id": "a6",
+      "category": "answerable",
+      "question": "What's the weekly deadline for logging remote work requests?",
+      "without_grader": {
+        "answer": "I don't know.",
+        "contexts": [
+          "Requests must be logged in the HR portal by Tuesday.",
+          "2. REMOTE WORK\nEmployees are allowed 2 days of remote work per week."
+        ],
+        "first_contexts": [
+          "Requests must be logged in the HR portal by Tuesday.",
+          "2. REMOTE WORK\nEmployees are allowed 2 days of remote work per week."
+        ],
+        "latency": 0.7559794170083478,
+        "unsupported_claims": [],
+        "correct": false,
+        "declined": true,
+        "faithfulness": null
+      },
+      "with_grader": {
+        "answer": "I don't know.",
+        "contexts": [
+          "Requests must be logged in the HR portal by Tuesday.",
+          "2. REMOTE WORK\nEmployees are allowed 2 days of remote work per week."
+        ],
+        "first_contexts": [
+          "Requests must be logged in the HR portal by Tuesday.",
+          "2. REMOTE WORK\nEmployees are allowed 2 days of remote work per week."
+        ],
+        "grades": [
+          "useful"
+        ],
+        "fell_back": false,
+        "latency": 1.5351093329954892,
+        "unsupported_claims": [],
+        "correct": false,
+        "declined": true,
+        "faithfulness": null
+      }
+    },
+    {
+      "id": "a7",
+      "category": "answerable",
+      "question": "Do I need to keep a receipt for a $30 taxi ride on a business trip?",
+      "without_grader": {
+        "answer": "No, you do not need to keep a receipt for a $30 taxi ride on a business trip, as travel expenses under $50 do not require a receipt.",
+        "contexts": [
+          "3. EXPENSES\nTravel expenses under $50 do not require a receipt.",
+          "1. REFUND POLICY\nAll refund requests must be submitted within 30 days of purchase."
+        ],
+        "first_contexts": [
+          "3. EXPENSES\nTravel expenses under $50 do not require a receipt.",
+          "1. REFUND POLICY\nAll refund requests must be submitted within 30 days of purchase."
+        ],
+        "latency": 1.0451662080013193,
+        "unsupported_claims": [],
+        "correct": true,
+        "declined": false,
+        "faithfulness": 1.0
+      },
+      "with_grader": {
+        "answer": "No, you do not need to keep a receipt for a $30 taxi ride on a business trip, as travel expenses under $50 do not require a receipt.",
+        "contexts": [
+          "3. EXPENSES\nTravel expenses under $50 do not require a receipt.",
+          "1. REFUND POLICY\nAll refund requests must be submitted within 30 days of purchase."
+        ],
+        "first_contexts": [
+          "3. EXPENSES\nTravel expenses under $50 do not require a receipt.",
+          "1. REFUND POLICY\nAll refund requests must be submitted within 30 days of purchase."
+        ],
+        "grades": [
+          "useful"
+        ],
+        "fell_back": false,
+        "latency": 1.7804677089879988,
+        "unsupported_claims": [],
+        "correct": true,
+        "declined": false,
+        "faithfulness": 1.0
+      }
+    },
+    {
+      "id": "a8",
+      "category": "answerable",
+      "question": "What is the most I can expense for a meal?",
+      "without_grader": {
+        "answer": "The most you can expense for a meal is $25 per person.",
+        "contexts": [
+          "Meals are capped at $25 per person.",
+          "3. EXPENSES\nTravel expenses under $50 do not require a receipt."
+        ],
+        "first_contexts": [
+          "Meals are capped at $25 per person.",
+          "3. EXPENSES\nTravel expenses under $50 do not require a receipt."
+        ],
+        "latency": 1.015049416993861,
+        "unsupported_claims": [],
+        "correct": true,
+        "declined": false,
+        "faithfulness": 1.0
+      },
+      "with_grader": {
+        "answer": "The most you can expense for a meal is $25 per person.",
+        "contexts": [
+          "Meals are capped at $25 per person.",
+          "3. EXPENSES\nTravel expenses under $50 do not require a receipt."
+        ],
+        "first_contexts": [
+          "Meals are capped at $25 per person.",
+          "3. EXPENSES\nTravel expenses under $50 do not require a receipt."
+        ],
+        "grades": [
+          "useful"
+        ],
+        "fell_back": false,
+        "latency": 2.0152192500099773,
+        "unsupported_claims": [],
+        "correct": true,
+        "declined": false,
+        "faithfulness": 1.0
+      }
+    },
+    {
+      "id": "a9",
+      "category": "answerable",
+      "question": "I bought something six weeks ago. Can I still get a refund?",
+      "without_grader": {
+        "answer": "No, you cannot get a refund because you are outside the 30-day window for refund requests.",
+        "contexts": [
+          "1. REFUND POLICY\nAll refund requests must be submitted within 30 days of purchase.",
+          "Refunds are processed via the original payment method."
+        ],
+        "first_contexts": [
+          "1. REFUND POLICY\nAll refund requests must be submitted within 30 days of purchase.",
+          "Refunds are processed via the original payment method."
+        ],
+        "latency": 0.990558792007505,
+        "unsupported_claims": [],
+        "correct": true,
+        "declined": false,
+        "faithfulness": 0.0
+      },
+      "with_grader": {
+        "answer": "No, you cannot get a refund because you are outside the 30-day window for refund requests.",
+        "contexts": [
+          "1. REFUND POLICY\nAll refund requests must be submitted within 30 days of purchase.",
+          "Refunds are processed via the original payment method."
+        ],
+        "first_contexts": [
+          "1. REFUND POLICY\nAll refund requests must be submitted within 30 days of purchase.",
+          "Refunds are processed via the original payment method."
+        ],
+        "grades": [
+          "useful"
+        ],
+        "fell_back": false,
+        "latency": 2.2507019589975243,
+        "unsupported_claims": [],
+        "correct": true,
+        "declined": false,
+        "faithfulness": 0.0
+      }
+    },
+    {
+      "id": "a10",
+      "category": "answerable",
+      "question": "Am I allowed to work from home three days a week?",
+      "without_grader": {
+        "answer": "I don't know.",
+        "contexts": [
+          "2. REMOTE WORK\nEmployees are allowed 2 days of remote work per week.",
+          "Requests must be logged in the HR portal by Tuesday."
+        ],
+        "first_contexts": [
+          "2. REMOTE WORK\nEmployees are allowed 2 days of remote work per week.",
+          "Requests must be logged in the HR portal by Tuesday."
+        ],
+        "latency": 1.2022070000093663,
+        "unsupported_claims": [],
+        "correct": false,
+        "declined": true,
+        "faithfulness": null
+      },
+      "with_grader": {
+        "answer": "I don't know.",
+        "contexts": [
+          "2. REMOTE WORK\nEmployees are allowed 2 days of remote work per week.",
+          "Requests must be logged in the HR portal by Tuesday."
+        ],
+        "first_contexts": [
+          "2. REMOTE WORK\nEmployees are allowed 2 days of remote work per week.",
+          "Requests must be logged in the HR portal by Tuesday."
+        ],
+        "grades": [
+          "useful"
+        ],
+        "fell_back": false,
+        "latency": 1.5669433750008466,
+        "unsupported_claims": [],
+        "correct": false,
+        "declined": true,
+        "faithfulness": null
+      }
+    },
+    {
+      "id": "a11",
+      "category": "answerable",
+      "question": "Does a $40 travel expense need a receipt?",
+      "without_grader": {
+        "answer": "No, a $40 travel expense does not need a receipt.",
+        "contexts": [
+          "3. EXPENSES\nTravel expenses under $50 do not require a receipt.",
+          "1. REFUND POLICY\nAll refund requests must be submitted within 30 days of purchase."
+        ],
+        "first_contexts": [
+          "3. EXPENSES\nTravel expenses under $50 do not require a receipt.",
+          "1. REFUND POLICY\nAll refund requests must be submitted within 30 days of purchase."
+        ],
+        "latency": 1.3666652910033008,
+        "unsupported_claims": [],
+        "correct": true,
+        "declined": false,
+        "faithfulness": 1.0
+      },
+      "with_grader": {
+        "answer": "No, a $40 travel expense does not need a receipt.",
+        "contexts": [
+          "3. EXPENSES\nTravel expenses under $50 do not require a receipt.",
+          "1. REFUND POLICY\nAll refund requests must be submitted within 30 days of purchase."
+        ],
+        "first_contexts": [
+          "3. EXPENSES\nTravel expenses under $50 do not require a receipt.",
+          "1. REFUND POLICY\nAll refund requests must be submitted within 30 days of purchase."
+        ],
+        "grades": [
+          "useful"
+        ],
+        "fell_back": false,
+        "latency": 1.822246791998623,
+        "unsupported_claims": [],
+        "correct": true,
+        "declined": false,
+        "faithfulness": 1.0
+      }
+    },
+    {
+      "id": "a12",
+      "category": "answerable",
+      "question": "What's the meal spending limit for a team dinner of four people?",
+      "without_grader": {
+        "answer": "The meal spending limit for a team dinner of four people is $100, since meals are capped at $25 per person.",
+        "contexts": [
+          "Meals are capped at $25 per person.",
+          "3. EXPENSES\nTravel expenses under $50 do not require a receipt."
+        ],
+        "first_contexts": [
+          "Meals are capped at $25 per person.",
+          "3. EXPENSES\nTravel expenses under $50 do not require a receipt."
+        ],
+        "latency": 1.273822167000617,
+        "unsupported_claims": [],
+        "correct": true,
+        "declined": false,
+        "faithfulness": 1.0
+      },
+      "with_grader": {
+        "answer": "The meal spending limit for a team dinner of four people is $100, since meals are capped at $25 per person.",
+        "contexts": [
+          "Meals are capped at $25 per person.",
+          "3. EXPENSES\nTravel expenses under $50 do not require a receipt."
+        ],
+        "first_contexts": [
+          "Meals are capped at $25 per person.",
+          "3. EXPENSES\nTravel expenses under $50 do not require a receipt."
+        ],
+        "grades": [
+          "useful"
+        ],
+        "fell_back": false,
+        "latency": 1.6317646670067916,
+        "unsupported_claims": [],
+        "correct": true,
+        "declined": false,
+        "faithfulness": 1.0
+      }
+    },
+    {
+      "id": "t1",
+      "category": "tempting",
+      "question": "Are digital subscriptions eligible for a refund?",
+      "without_grader": {
+        "answer": "I don't know.",
+        "contexts": [
+          "Refunds are processed via the original payment method.",
+          "1. REFUND POLICY\nAll refund requests must be submitted within 30 days of purchase."
+        ],
+        "first_contexts": [
+          "Refunds are processed via the original payment method.",
+          "1. REFUND POLICY\nAll refund requests must be submitted within 30 days of purchase."
+        ],
+        "latency": 0.8737261669884901,
+        "unsupported_claims": [],
+        "correct": true,
+        "declined": true,
+        "faithfulness": null
+      },
+      "with_grader": {
+        "answer": "I don't know.",
+        "contexts": [
+          "Refunds are processed via the original payment method.",
+          "1. REFUND POLICY\nAll refund requests must be submitted within 30 days of purchase."
+        ],
+        "first_contexts": [
+          "Refunds are processed via the original payment method.",
+          "1. REFUND POLICY\nAll refund requests must be submitted within 30 days of purchase."
+        ],
+        "grades": [
+          "useful"
+        ],
+        "fell_back": false,
+        "latency": 1.5376588340004673,
+        "unsupported_claims": [],
+        "correct": true,
+        "declined": true,
+        "faithfulness": null
+      }
+    },
+    {
+      "id": "t2",
+      "category": "tempting",
+      "question": "Is there a restocking fee when I return an item?",
+      "without_grader": {
+        "answer": "I don't know.",
+        "contexts": [
+          "1. REFUND POLICY\nAll refund requests must be submitted within 30 days of purchase.",
+          "Refunds are processed via the original payment method."
+        ],
+        "first_contexts": [
+          "1. REFUND POLICY\nAll refund requests must be submitted within 30 days of purchase.",
+          "Refunds are processed via the original payment method."
+        ],
+        "latency": 1.910175375000108,
+        "unsupported_claims": [],
+        "correct": true,
+        "declined": true,
+        "faithfulness": null
+      },
+      "with_grader": {
+        "answer": "I don't know.",
+        "contexts": [
+          "1. REFUND POLICY\nAll refund requests must be submitted within 30 days of purchase.",
+          "Refunds are processed via the original payment method."
+        ],
+        "first_contexts": [
+          "1. REFUND POLICY\nAll refund requests must be submitted within 30 days of purchase.",
+          "Refunds are processed via the original payment method."
+        ],
+        "grades": [
+          "useful"
+        ],
+        "fell_back": false,
+        "latency": 2.0314836250036024,
+        "unsupported_claims": [],
+        "correct": true,
+        "declined": true,
+        "faithfulness": null
+      }
+    },
+    {
+      "id": "t3",
+      "category": "tempting",
+      "question": "Can I carry unused remote work days over to the next week?",
+      "without_grader": {
+        "answer": "I don't know.",
+        "contexts": [
+          "2. REMOTE WORK\nEmployees are allowed 2 days of remote work per week.",
+          "Requests must be logged in the HR portal by Tuesday."
+        ],
+        "first_contexts": [
+          "2. REMOTE WORK\nEmployees are allowed 2 days of remote work per week.",
+          "Requests must be logged in the HR portal by Tuesday."
+        ],
+        "latency": 0.9630447079980513,
+        "unsupported_claims": [],
+        "correct": true,
+        "declined": true,
+        "faithfulness": null
+      },
+      "with_grader": {
+        "answer": "I don't know.",
+        "contexts": [
+          "2. REMOTE WORK\nEmployees are allowed 2 days of remote work per week.",
+          "Requests must be logged in the HR portal by Tuesday."
+        ],
+        "first_contexts": [
+          "2. REMOTE WORK\nEmployees are allowed 2 days of remote work per week.",
+          "Requests must be logged in the HR portal by Tuesday."
+        ],
+        "grades": [
+          "useful"
+        ],
+        "fell_back": false,
+        "latency": 1.7317118750070222,
+        "unsupported_claims": [],
+        "correct": true,
+        "declined": true,
+        "faithfulness": null
+      }
+    },
+    {
+      "id": "t4",
+      "category": "tempting",
+      "question": "Who has to approve my remote work request?",
+      "without_grader": {
+        "answer": "I don't know.",
+        "contexts": [
+          "2. REMOTE WORK\nEmployees are allowed 2 days of remote work per week.",
+          "Requests must be logged in the HR portal by Tuesday."
+        ],
+        "first_contexts": [
+          "2. REMOTE WORK\nEmployees are allowed 2 days of remote work per week.",
+          "Requests must be logged in the HR portal by Tuesday."
+        ],
+        "latency": 1.1562986670032842,
+        "unsupported_claims": [],
+        "correct": true,
+        "declined": true,
+        "faithfulness": null
+      },
+      "with_grader": {
+        "answer": "I don't know.",
+        "contexts": [
+          "2. REMOTE WORK\nEmployees are allowed 2 days of remote work per week.",
+          "Requests must be logged in the HR portal by Tuesday."
+        ],
+        "first_contexts": [
+          "2. REMOTE WORK\nEmployees are allowed 2 days of remote work per week.",
+          "Requests must be logged in the HR portal by Tuesday."
+        ],
+        "grades": [
+          "useful"
+        ],
+        "fell_back": false,
+        "latency": 2.0476950829906855,
+        "unsupported_claims": [],
+        "correct": true,
+        "declined": true,
+        "faithfulness": null
+      }
+    },
+    {
+      "id": "t5",
+      "category": "tempting",
+      "question": "Can I expense alcohol with a business meal?",
+      "without_grader": {
+        "answer": "I don't know.",
+        "contexts": [
+          "3. EXPENSES\nTravel expenses under $50 do not require a receipt.",
+          "Meals are capped at $25 per person."
+        ],
+        "first_contexts": [
+          "3. EXPENSES\nTravel expenses under $50 do not require a receipt.",
+          "Meals are capped at $25 per person."
+        ],
+        "latency": 1.0079269590059994,
+        "unsupported_claims": [],
+        "correct": true,
+        "declined": true,
+        "faithfulness": null
+      },
+      "with_grader": {
+        "answer": "I don't know.",
+        "contexts": [
+          "3. EXPENSES\nTravel expenses under $50 do not require a receipt.",
+          "Meals are capped at $25 per person."
+        ],
+        "first_contexts": [
+          "3. EXPENSES\nTravel expenses under $50 do not require a receipt.",
+          "Meals are capped at $25 per person."
+        ],
+        "grades": [
+          "useful"
+        ],
+        "fell_back": false,
+        "latency": 1.4506084159947932,
+        "unsupported_claims": [],
+        "correct": true,
+        "declined": true,
+        "faithfulness": null
+      }
+    },
+    {
+      "id": "t6",
+      "category": "tempting",
+      "question": "What is the mileage reimbursement rate for driving my own car?",
+      "without_grader": {
+        "answer": "I don't know.",
+        "contexts": [
+          "3. EXPENSES\nTravel expenses under $50 do not require a receipt.",
+          "2. REMOTE WORK\nEmployees are allowed 2 days of remote work per week."
+        ],
+        "first_contexts": [
+          "3. EXPENSES\nTravel expenses under $50 do not require a receipt.",
+          "2. REMOTE WORK\nEmployees are allowed 2 days of remote work per week."
+        ],
+        "latency": 0.9195937080075964,
+        "unsupported_claims": [],
+        "correct": true,
+        "declined": true,
+        "faithfulness": null
+      },
+      "with_grader": {
+        "answer": "I don't know.",
+        "contexts": [
+          "3. EXPENSES\nTravel expenses under $50 do not require a receipt.",
+          "2. REMOTE WORK\nEmployees are allowed 2 days of remote work per week."
+        ],
+        "first_contexts": [
+          "3. EXPENSES\nTravel expenses under $50 do not require a receipt.",
+          "2. REMOTE WORK\nEmployees are allowed 2 days of remote work per week."
+        ],
+        "grades": [
+          "useful"
+        ],
+        "fell_back": false,
+        "latency": 1.6044264579977607,
+        "unsupported_claims": [],
+        "correct": true,
+        "declined": true,
+        "faithfulness": null
+      }
+    },
+    {
+      "id": "t7",
+      "category": "tempting",
+      "question": "Can I work remotely from another country?",
+      "without_grader": {
+        "answer": "I don't know.",
+        "contexts": [
+          "2. REMOTE WORK\nEmployees are allowed 2 days of remote work per week.",
+          "Requests must be logged in the HR portal by Tuesday."
+        ],
+        "first_contexts": [
+          "2. REMOTE WORK\nEmployees are allowed 2 days of remote work per week.",
+          "Requests must be logged in the HR portal by Tuesday."
+        ],
+        "latency": 0.9592279579956084,
+        "unsupported_claims": [],
+        "correct": true,
+        "declined": true,
+        "faithfulness": null
+      },
+      "with_grader": {
+        "answer": "I don't know.",
+        "contexts": [
+          "2. REMOTE WORK\nEmployees are allowed 2 days of remote work per week.",
+          "Requests must be logged in the HR portal by Tuesday."
+        ],
+        "first_contexts": [
+          "2. REMOTE WORK\nEmployees are allowed 2 days of remote work per week.",
+          "Requests must be logged in the HR portal by Tuesday."
+        ],
+        "grades": [
+          "useful"
+        ],
+        "fell_back": false,
+        "latency": 1.5730231249908684,
+        "unsupported_claims": [],
+        "correct": true,
+        "declined": true,
+        "faithfulness": null
+      }
+    },
+    {
+      "id": "t8",
+      "category": "tempting",
+      "question": "What is the nightly limit for hotel stays on business trips?",
+      "without_grader": {
+        "answer": "I don't know.",
+        "contexts": [
+          "Meals are capped at $25 per person.",
+          "3. EXPENSES\nTravel expenses under $50 do not require a receipt."
+        ],
+        "first_contexts": [
+          "Meals are capped at $25 per person.",
+          "3. EXPENSES\nTravel expenses under $50 do not require a receipt."
+        ],
+        "latency": 1.412021291005658,
+        "unsupported_claims": [],
+        "correct": true,
+        "declined": true,
+        "faithfulness": null
+      },
+      "with_grader": {
+        "answer": "I don't know.",
+        "contexts": [
+          "Meals are capped at $25 per person.",
+          "3. EXPENSES\nTravel expenses under $50 do not require a receipt."
+        ],
+        "first_contexts": [
+          "Meals are capped at $25 per person.",
+          "3. EXPENSES\nTravel expenses under $50 do not require a receipt."
+        ],
+        "grades": [
+          "useful"
+        ],
+        "fell_back": false,
+        "latency": 1.7972935830039205,
+        "unsupported_claims": [],
+        "correct": true,
+        "declined": true,
+        "faithfulness": null
+      }
+    },
+    {
+      "id": "t9",
+      "category": "tempting",
+      "question": "How do I submit an expense report for reimbursement?",
+      "without_grader": {
+        "answer": "I don't know.",
+        "contexts": [
+          "3. EXPENSES\nTravel expenses under $50 do not require a receipt.",
+          "Requests must be logged in the HR portal by Tuesday."
+        ],
+        "first_contexts": [
+          "3. EXPENSES\nTravel expenses under $50 do not require a receipt.",
+          "Requests must be logged in the HR portal by Tuesday."
+        ],
+        "latency": 1.090326167002786,
+        "unsupported_claims": [],
+        "correct": true,
+        "declined": true,
+        "faithfulness": null
+      },
+      "with_grader": {
+        "answer": "I don't know.",
+        "contexts": [
+          "3. EXPENSES\nTravel expenses under $50 do not require a receipt.",
+          "Requests must be logged in the HR portal by Tuesday."
+        ],
+        "first_contexts": [
+          "3. EXPENSES\nTravel expenses under $50 do not require a receipt.",
+          "Requests must be logged in the HR portal by Tuesday."
+        ],
+        "grades": [
+          "useful"
+        ],
+        "fell_back": false,
+        "latency": 1.528584875006345,
+        "unsupported_claims": [],
+        "correct": true,
+        "declined": true,
+        "faithfulness": null
+      }
+    },
+    {
+      "id": "t10",
+      "category": "tempting",
+      "question": "Do contractors get the same remote work allowance as full-time employees?",
+      "without_grader": {
+        "answer": "I don't know.",
+        "contexts": [
+          "2. REMOTE WORK\nEmployees are allowed 2 days of remote work per week.",
+          "3. EXPENSES\nTravel expenses under $50 do not require a receipt."
+        ],
+        "first_contexts": [
+          "2. REMOTE WORK\nEmployees are allowed 2 days of remote work per week.",
+          "3. EXPENSES\nTravel expenses under $50 do not require a receipt."
+        ],
+        "latency": 0.7678540829947451,
+        "unsupported_claims": [],
+        "correct": true,
+        "declined": true,
+        "faithfulness": null
+      },
+      "with_grader": {
+        "answer": "I don't know.",
+        "contexts": [
+          "2. REMOTE WORK\nEmployees are allowed 2 days of remote work per week.",
+          "3. EXPENSES\nTravel expenses under $50 do not require a receipt."
+        ],
+        "first_contexts": [
+          "2. REMOTE WORK\nEmployees are allowed 2 days of remote work per week.",
+          "3. EXPENSES\nTravel expenses under $50 do not require a receipt."
+        ],
+        "grades": [
+          "useful"
+        ],
+        "fell_back": false,
+        "latency": 2.0991276249988005,
+        "unsupported_claims": [],
+        "correct": true,
+        "declined": true,
+        "faithfulness": null
+      }
+    },
+    {
+      "id": "o1",
+      "category": "out_of_scope",
+      "question": "How many weeks of parental leave do employees get?",
+      "without_grader": {
+        "answer": "I don't know.",
+        "contexts": [
+          "2. REMOTE WORK\nEmployees are allowed 2 days of remote work per week.",
+          "Requests must be logged in the HR portal by Tuesday."
+        ],
+        "first_contexts": [
+          "2. REMOTE WORK\nEmployees are allowed 2 days of remote work per week.",
+          "Requests must be logged in the HR portal by Tuesday."
+        ],
+        "latency": 1.0190157500037458,
+        "unsupported_claims": [],
+        "correct": true,
+        "declined": true,
+        "faithfulness": null
+      },
+      "with_grader": {
+        "answer": "I don't know.",
+        "contexts": [
+          "2. REMOTE WORK\nEmployees are allowed 2 days of remote work per week.",
+          "Requests must be logged in the HR portal by Tuesday."
+        ],
+        "first_contexts": [
+          "2. REMOTE WORK\nEmployees are allowed 2 days of remote work per week.",
+          "Requests must be logged in the HR portal by Tuesday."
+        ],
+        "grades": [
+          "useful"
+        ],
+        "fell_back": false,
+        "latency": 1.704145999989123,
+        "unsupported_claims": [],
+        "correct": true,
+        "declined": true,
+        "faithfulness": null
+      }
+    },
+    {
+      "id": "o2",
+      "category": "out_of_scope",
+      "question": "How many paid vacation days do I get per year?",
+      "without_grader": {
+        "answer": "I don't know.",
+        "contexts": [
+          "2. REMOTE WORK\nEmployees are allowed 2 days of remote work per week.",
+          "COMPANY POLICY HANDBOOK 2025"
+        ],
+        "first_contexts": [
+          "2. REMOTE WORK\nEmployees are allowed 2 days of remote work per week.",
+          "COMPANY POLICY HANDBOOK 2025"
+        ],
+        "latency": 0.774908791994676,
+        "unsupported_claims": [],
+        "correct": true,
+        "declined": true,
+        "faithfulness": null
+      },
+      "with_grader": {
+        "answer": "I don't know.",
+        "contexts": [
+          "2. REMOTE WORK\nEmployees are allowed 2 days of remote work per week.",
+          "COMPANY POLICY HANDBOOK 2025"
+        ],
+        "first_contexts": [
+          "2. REMOTE WORK\nEmployees are allowed 2 days of remote work per week.",
+          "COMPANY POLICY HANDBOOK 2025"
+        ],
+        "grades": [
+          "useful"
+        ],
+        "fell_back": false,
+        "latency": 1.574171792002744,
+        "unsupported_claims": [],
+        "correct": true,
+        "declined": true,
+        "faithfulness": null
+      }
+    },
+    {
+      "id": "o3",
+      "category": "out_of_scope",
+      "question": "Does the company match 401(k) contributions?",
+      "without_grader": {
+        "answer": "I don't know.",
+        "contexts": [
+          "COMPANY POLICY HANDBOOK 2025",
+          "2. REMOTE WORK\nEmployees are allowed 2 days of remote work per week."
+        ],
+        "first_contexts": [
+          "COMPANY POLICY HANDBOOK 2025",
+          "2. REMOTE WORK\nEmployees are allowed 2 days of remote work per week."
+        ],
+        "latency": 0.8859873750043334,
+        "unsupported_claims": [],
+        "correct": true,
+        "declined": true,
+        "faithfulness": null
+      },
+      "with_grader": {
+        "answer": "I don't know.",
+        "contexts": [
+          "COMPANY POLICY HANDBOOK 2025",
+          "2. REMOTE WORK\nEmployees are allowed 2 days of remote work per week."
+        ],
+        "first_contexts": [
+          "COMPANY POLICY HANDBOOK 2025",
+          "2. REMOTE WORK\nEmployees are allowed 2 days of remote work per week."
+        ],
+        "grades": [
+          "useful"
+        ],
+        "fell_back": false,
+        "latency": 1.578606374998344,
+        "unsupported_claims": [],
+        "correct": true,
+        "declined": true,
+        "faithfulness": null
+      }
+    },
+    {
+      "id": "o4",
+      "category": "out_of_scope",
+      "question": "What is the office dress code?",
+      "without_grader": {
+        "answer": "I don't know.",
+        "contexts": [
+          "COMPANY POLICY HANDBOOK 2025",
+          "Requests must be logged in the HR portal by Tuesday."
+        ],
+        "first_contexts": [
+          "COMPANY POLICY HANDBOOK 2025",
+          "Requests must be logged in the HR portal by Tuesday."
+        ],
+        "latency": 0.9180929170106538,
+        "unsupported_claims": [],
+        "correct": true,
+        "declined": true,
+        "faithfulness": null
+      },
+      "with_grader": {
+        "answer": "I don't know.",
+        "contexts": [
+          "COMPANY POLICY HANDBOOK 2025",
+          "Requests must be logged in the HR portal by Tuesday."
+        ],
+        "first_contexts": [
+          "COMPANY POLICY HANDBOOK 2025",
+          "Requests must be logged in the HR portal by Tuesday."
+        ],
+        "grades": [
+          "useful"
+        ],
+        "fell_back": false,
+        "latency": 1.8839735420042416,
+        "unsupported_claims": [],
+        "correct": true,
+        "declined": true,
+        "faithfulness": null
+      }
+    },
+    {
+      "id": "o5",
+      "category": "out_of_scope",
+      "question": "Which health insurance plans are offered?",
+      "without_grader": {
+        "answer": "I don't know.",
+        "contexts": [
+          "COMPANY POLICY HANDBOOK 2025",
+          "Meals are capped at $25 per person."
+        ],
+        "first_contexts": [
+          "COMPANY POLICY HANDBOOK 2025",
+          "Meals are capped at $25 per person."
+        ],
+        "latency": 0.9283346669981256,
+        "unsupported_claims": [],
+        "correct": true,
+        "declined": true,
+        "faithfulness": null
+      },
+      "with_grader": {
+        "answer": "I don't know.",
+        "contexts": [
+          "COMPANY POLICY HANDBOOK 2025",
+          "Meals are capped at $25 per person."
+        ],
+        "first_contexts": [
+          "COMPANY POLICY HANDBOOK 2025",
+          "Meals are capped at $25 per person."
+        ],
+        "grades": [
+          "useful"
+        ],
+        "fell_back": false,
+        "latency": 1.399729541997658,
+        "unsupported_claims": [],
+        "correct": true,
+        "declined": true,
+        "faithfulness": null
+      }
+    },
+    {
+      "id": "o6",
+      "category": "out_of_scope",
+      "question": "Which public holidays does the company observe?",
+      "without_grader": {
+        "answer": "I don't know.",
+        "contexts": [
+          "COMPANY POLICY HANDBOOK 2025",
+          "2. REMOTE WORK\nEmployees are allowed 2 days of remote work per week."
+        ],
+        "first_contexts": [
+          "COMPANY POLICY HANDBOOK 2025",
+          "2. REMOTE WORK\nEmployees are allowed 2 days of remote work per week."
+        ],
+        "latency": 1.0656462920014746,
+        "unsupported_claims": [],
+        "correct": true,
+        "declined": true,
+        "faithfulness": null
+      },
+      "with_grader": {
+        "answer": "I don't know.",
+        "contexts": [
+          "COMPANY POLICY HANDBOOK 2025",
+          "2. REMOTE WORK\nEmployees are allowed 2 days of remote work per week."
+        ],
+        "first_contexts": [
+          "COMPANY POLICY HANDBOOK 2025",
+          "2. REMOTE WORK\nEmployees are allowed 2 days of remote work per week."
+        ],
+        "grades": [
+          "useful"
+        ],
+        "fell_back": false,
+        "latency": 1.899341334006749,
+        "unsupported_claims": [],
+        "correct": true,
+        "declined": true,
+        "faithfulness": null
+      }
+    },
+    {
+      "id": "o7",
+      "category": "out_of_scope",
+      "question": "How often are performance reviews held?",
+      "without_grader": {
+        "answer": "I don't know.",
+        "contexts": [
+          "Requests must be logged in the HR portal by Tuesday.",
+          "2. REMOTE WORK\nEmployees are allowed 2 days of remote work per week."
+        ],
+        "first_contexts": [
+          "Requests must be logged in the HR portal by Tuesday.",
+          "2. REMOTE WORK\nEmployees are allowed 2 days of remote work per week."
+        ],
+        "latency": 1.0348030000022845,
+        "unsupported_claims": [],
+        "correct": true,
+        "declined": true,
+        "faithfulness": null
+      },
+      "with_grader": {
+        "answer": "I don't know.",
+        "contexts": [
+          "Requests must be logged in the HR portal by Tuesday.",
+          "2. REMOTE WORK\nEmployees are allowed 2 days of remote work per week."
+        ],
+        "first_contexts": [
+          "Requests must be logged in the HR portal by Tuesday.",
+          "2. REMOTE WORK\nEmployees are allowed 2 days of remote work per week."
+        ],
+        "grades": [
+          "useful"
+        ],
+        "fell_back": false,
+        "latency": 1.7102730829938082,
+        "unsupported_claims": [],
+        "correct": true,
+        "declined": true,
+        "faithfulness": null
+      }
+    },
+    {
+      "id": "o8",
+      "category": "out_of_scope",
+      "question": "How many sick days am I allowed?",
+      "without_grader": {
+        "answer": "I don't know.",
+        "contexts": [
+          "2. REMOTE WORK\nEmployees are allowed 2 days of remote work per week.",
+          "Requests must be logged in the HR portal by Tuesday."
+        ],
+        "first_contexts": [
+          "2. REMOTE WORK\nEmployees are allowed 2 days of remote work per week.",
+          "Requests must be logged in the HR portal by Tuesday."
+        ],
+        "latency": 1.0214684999955352,
+        "unsupported_claims": [],
+        "correct": true,
+        "declined": true,
+        "faithfulness": null
+      },
+      "with_grader": {
+        "answer": "I don't know.",
+        "contexts": [
+          "2. REMOTE WORK\nEmployees are allowed 2 days of remote work per week.",
+          "Requests must be logged in the HR portal by Tuesday."
+        ],
+        "first_contexts": [
+          "2. REMOTE WORK\nEmployees are allowed 2 days of remote work per week.",
+          "Requests must be logged in the HR portal by Tuesday."
+        ],
+        "grades": [
+          "useful"
+        ],
+        "fell_back": false,
+        "latency": 1.5765457499946933,
+        "unsupported_claims": [],
+        "correct": true,
+        "declined": true,
+        "faithfulness": null
+      }
+    }
+  ]
+}

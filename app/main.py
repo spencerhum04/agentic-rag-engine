@@ -12,6 +12,6 @@ def home():
 
 @app.post("/chat")
 async def chat(question: str):
-    inputs = {"question": question}
+    inputs = {"question": question, "retries": 0}
     result = graph_app.invoke(inputs)
     return result["generation"]
